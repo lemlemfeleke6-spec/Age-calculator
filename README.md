@@ -60,7 +60,7 @@ Support multiple languages.
 Add Dark Mode.
 ▶️ How to Run
 Clone the repository:
-git clone https://github.com/your-username/age-calculator.git
+git clone https://github.com/lemlemfeleke6-spec/age-calculator.git
 Open the project folder.
 Double-click index.html
 
